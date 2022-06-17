@@ -14,3 +14,5 @@ SET BRIDGE
  add bridge=bridge1 interface=ether6
  add bridge=bridge1 interface=ether7
  add bridge=bridge1 interface=ether8
+
+ /ip dhcp-client add interface=bridge1 disable=no
