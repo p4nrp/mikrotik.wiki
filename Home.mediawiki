@@ -5,4 +5,4 @@ MIKROTIK
 
 
 
-*[[Router Sederhana]]
+*[[Router Sederhana BRIDGE]]
